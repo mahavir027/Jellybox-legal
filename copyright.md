@@ -30,4 +30,6 @@ Developer: Mahavir zinzuvadiya
 
 Email: amjey027@gmail.com
 
-© 2026 Jellybox. All rights reserved.
+Underline Labs
+© 2026 Underline Labs
+All rights reserved.
