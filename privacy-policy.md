@@ -1,39 +1,118 @@
-Jellybox – Privacy Policy
+# JellyBox – Privacy Policy
 
-Effective date: December 16, 2026
+**Effective Date:** December 17, 2026
+**Developer:** Underline Labs
+**Application:** JellyBox
 
-Jellybox is a mobile puzzle game developed by Mahavir Jinjuwadia.
+## 1. Introduction
 
-1. Information Collection
+Underline Labs respects your privacy. This Privacy Policy explains how JellyBox collects, uses and protects information when you use our application.
 
-Jellybox does not collect, transmit, share or sell personal information in its current offline version.
+## 2. Information Collection
 
-2. Local Data Storage
+JellyBox does not require users to create an account or provide their name, email address, phone number or payment information to play.
 
-The game may store gameplay progress, completed levels, preferences and settings locally on your device.
+JellyBox uses Firebase Remote Config, which automatically processes certain technical information, including:
 
-3. Third-Party Services
+- Firebase Installation ID
+- Approximate country or region inferred from IP address
+- Device language and time zone
+- Operating system and platform version
+- Application and SDK information
 
-Jellybox currently does not use third-party advertising, analytics or authentication services.
+JellyBox does not request precise GPS location.
 
-4. Data Retention and Deletion
+## 3. Purpose of Data Collection
 
-Users can delete locally stored game data by clearing the application's data or uninstalling the game, subject to device backup settings.
+Technical information is processed to:
 
-5. Children's Privacy
+- Check for application updates.
+- Manage minimum supported application versions.
+- Retrieve remote application configuration.
+- Maintain application functionality and compatibility.
 
-Jellybox does not knowingly collect personal information from children.
+## 4. Local Data Storage
 
-6. Data Security
+JellyBox stores the following information locally on your device:
 
-We respect user privacy and aim to minimize unnecessary data collection.
+- Game progress
+- Completed levels
+- Star ratings
+- Personal best move records
+- Game preferences and settings
 
-7. Changes to This Privacy Policy
+Gameplay progress is not uploaded to a developer-operated cloud storage service.
 
-This Privacy Policy may be updated when new features or services are introduced. Updates will be published on this page.
+## 5. Third-Party Services
 
-8. Contact Us
+JellyBox uses the following Google Firebase services:
 
-Developer: Mahavir zinzuvadiya 
+- Firebase Remote Config
+- Firebase Installations
+
+These services process technical information to provide application functionality.
+
+For more information, please visit:
+
+- [Firebase Privacy and Security](https://firebase.google.com/support/privacy)
+- [Google Privacy Policy](https://policies.google.com/privacy)
+
+## 6. Advertising and Analytics
+
+JellyBox currently does not contain advertisements, third-party advertising SDKs, Google Analytics or in-app purchases.
+
+We do not sell personal information or use it for targeted advertising.
+
+## 7. Internet Connectivity
+
+JellyBox supports offline gameplay.
+
+An internet connection is required to retrieve remote configuration and check for application updates.
+
+Previously retrieved mandatory update requirements may remain active while offline.
+
+## 8. Data Security
+
+Firebase uses HTTPS encryption to protect information transmitted between the application and its servers.
+
+We take reasonable measures to protect user information.
+
+## 9. Data Retention and Deletion
+
+Local game progress and preferences remain on your device until reset, cleared or removed, subject to device backup settings.
+
+Users can remove local gameplay progress through the Reset Data option, clear application storage or uninstall the application.
+
+Firebase Installation IDs are retained according to Firebase's applicable retention policies. Firebase Remote Config retains installation identifiers until the developer initiates deletion through the relevant API.
+
+Clearing local game progress does not automatically delete Firebase records.
+
+For privacy-related inquiries, please contact us using the email address below.
+
+## 10. Children's Privacy
+
+JellyBox is intended for users aged 13 years and above.
+
+The application is not specifically directed toward children under 13.
+
+If you believe a child has provided personal information inappropriately, please contact us.
+
+## 11. Changes to This Privacy Policy
+
+We may update this Privacy Policy to reflect changes in application features, third-party services or legal requirements.
+
+Any changes will be published on this page with an updated effective date.
+
+## 12. Contact Us
+
+Developer: Underline Labs
+
+Contact: Mahavir Zinzuvadiya
+
+Location: Surendranagar, Gujarat, India
 
 Email: amjey027@gmail.com
+
+---
+
+© 2026 Underline Labs. All rights reserved.
